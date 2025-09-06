@@ -1,0 +1,58 @@
+@import "tailwindcss";
+header {
+    /* background: #d6a354; */
+    /* backdrop-filter: blur(8px); same as `backdrop-blur` in Tailwind */
+}
+a {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#home {
+    background: url('./assets/images/client-doing-hair-cut-barber-shop-salon.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    /* position: relative; */
+    overflow: hidden;
+    z-index: 0;
+    color: white;
+    border-bottom: 15px solid #d6a354;
+}
+
+#home::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to right, rgba(199, 134, 21, 0.5), rgba(11, 210, 203, 0.6)); 
+    z-index: 1;
+    pointer-events: none;  
+}
+
+
+#home .content {
+    position: relative;
+    z-index: 2;
+}
+
+#services h2 ,
+#services h3,
+#about h2,
+#gallery h3,
+#gallery p {
+    font-family:Verdana, Geneva, Tahoma, sans-serif ;
+}
+
+#contact {
+    background: url('./assets/images/vintage-chair-barbershop.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    /* position: relative; */
+    overflow: hidden;
+    z-index: 0;
+}
